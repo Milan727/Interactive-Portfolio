@@ -1,0 +1,11 @@
+{
+  "name": "milan-interactive-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive Skeuomorphic Desk & Playground Portfolio of Milan Tiwari",
+  "scripts": {
+    "build": "mkdir -p public && cp index.html style.css script.js public/ 2>/dev/null || true",
+    "vercel-build": "mkdir -p public && cp index.html style.css script.js public/ 2>/dev/null || true",
+    "start": "npx serve ."
+  }
+}
