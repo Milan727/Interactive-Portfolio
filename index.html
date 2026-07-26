@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Milan Tiwari — Interactive Desk &amp; Playground Portfolio</title>
+    <meta name="description" content="Tactile Interactive Desk & Playground Portfolio of Milan Tiwari — Software Engineer, Salesforce Developer & AWS Cloud Specialist.">
+    <meta property="og:title" content="Milan Tiwari — Interactive Desk &amp; Playground Portfolio">
+    <meta property="og:description" content="Interactive 3D desk with spinning vinyl record player, Mac folder drawers, LED dot matrix, and ZSH CLI.">
+
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Paper Grain Texture Overlay -->
+    <div class="paper-overlay"></div>
+
+    <!-- TOP NAVIGATION HEADER -->
+    <header class="top-nav">
+        <a href="#" class="brand-title">
+            <span class="brand-dot"></span>
+            <span>MILAN TIWARI // INTERACTIVE DESK</span>
+        </a>
+
+        <div class="nav-right-actions">
+            <a href="https://github.com/Milan727/Portfolio.git" target="_blank" rel="noopener" class="nav-link-item">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i> Main Resume Site ↗
+            </a>
+            <button id="themeToggleBtn" class="btn-desk-mode">💡 VINTAGE DESK</button>
+        </div>
+    </header>
+
+    <!-- INTERACTIVE DESK VIEWPORT -->
+    <main class="desk-viewport">
+        <div class="desk-grid">
+
+            <!-- 1. SWINGING LANYARD ID BADGE -->
+            <div class="badge-lanyard-wrapper" id="lanyardBadge" title="Hover / Drag to Swing Badge">
+                <div class="lanyard-strap"></div>
+                <div class="badge-card-container">
+                    <div class="badge-inner">
+                        <div class="badge-avatar">
+                            👨‍💻
+                        </div>
+                        <div>
+                            <div class="badge-name">MILAN TIWARI</div>
+                            <div class="badge-role">SOFTWARE &amp; SALESFORCE DEV</div>
+                        </div>
+                        <div class="badge-barcode">
+                            ID: 2026-MILAN-DEV // ITM GWALIOR
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. INTERACTIVE VINYL RECORD PLAYER -->
+            <div class="turntable-card">
+                <div id="vinylDisc" class="vinyl-disc">
+                    <div class="vinyl-label">
+                        <i class="fa-solid fa-music"></i>
+                    </div>
+                </div>
+                <div style="text-align: center;">
+                    <div style="font-weight: 800; font-size: 0.9rem;">LO-FI VIBE PLAYLIST</div>
+                    <div style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--muted-text);">Track: Creative Code Beats</div>
+                </div>
+                <button id="playVinylBtn" class="btn-vinyl-play">
+                    <i class="fa-solid fa-play"></i> <span id="vinylPlayText">play lo-fi vibe</span>
+                </button>
+            </div>
+
+            <!-- 3. 3D MAC FOLDER DRAWERS WITH FLOATING ASSETS -->
+            <div class="folders-section">
+
+                <!-- Folder 1: Salesforce CRM -->
+                <div class="folder-widget" title="Salesforce CRM Projects">
+                    <div class="folder-back"></div>
+                    <div class="folder-floating-icon">⚡</div>
+                    <div class="folder-front">
+                        <div class="folder-title">Salesforce CRM</div>
+                    </div>
+                </div>
+
+                <!-- Folder 2: Cloud Infra -->
+                <div class="folder-widget" title="AWS Cloud Infrastructure">
+                    <div class="folder-back" style="background: #D97706;"></div>
+                    <div class="folder-floating-icon">☁</div>
+                    <div class="folder-front" style="background: #F59E0B;">
+                        <div class="folder-title">AWS Cloud</div>
+                    </div>
+                </div>
+
+                <!-- Folder 3: SkyStore App -->
+                <div class="folder-widget" title="SkyStore Vault">
+                    <div class="folder-back" style="background: #059669;"></div>
+                    <div class="folder-floating-icon">🔒</div>
+                    <div class="folder-front" style="background: #10B981;">
+                        <div class="folder-title">SkyStore Vault</div>
+                    </div>
+                </div>
+
+                <!-- Folder 4: AI & NLP -->
+                <div class="folder-widget" title="NEXUS AI Chatbot">
+                    <div class="folder-back" style="background: #7C3AED;"></div>
+                    <div class="folder-floating-icon">🤖</div>
+                    <div class="folder-front" style="background: #8B5CF6;">
+                        <div class="folder-title">NEXUS AI</div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- 4. RETRO 18x10 LED DOT MATRIX DISPLAY -->
+            <div class="led-matrix-card">
+                <div class="led-label">BRAND LED MATRIX // 18x5 GRID</div>
+                <div id="ledMatrixGrid" class="led-grid"></div>
+            </div>
+
+            <!-- 5. INTERACTIVE ZSH TERMINAL CLI WINDOW -->
+            <div class="terminal-window">
+                <div class="terminal-header">
+                    <div class="terminal-dots">
+                        <span class="terminal-dot term-red"></span>
+                        <span class="terminal-dot term-yellow"></span>
+                        <span class="terminal-dot term-green"></span>
+                    </div>
+                    <span class="terminal-title">milan@macbook ~ zsh</span>
+                    <div></div>
+                </div>
+                <div id="termBody" class="terminal-body">
+                    <div style="color: var(--muted-text);">ZSH Terminal 5.9 (x86_64-apple-darwin). Type 'help' for available commands.</div>
+                    <div style="margin-top: 0.5rem;"><span class="term-prompt">milan@macbook ~ %</span> <input type="text" id="termInput" class="term-input" placeholder="type 'help' &amp; press enter..." autofocus></div>
+                </div>
+            </div>
+
+            <!-- 6. STICKY NOTES & POLAROID ACCESSORIES -->
+            <div class="sticky-note">
+                📌 <strong>Status:</strong><br>
+                Open for <u>Internships</u> &amp; <u>Full-Time Roles</u> in Software &amp; Salesforce Eng!
+            </div>
+
+            <div class="polaroid-card">
+                <div class="polaroid-img-placeholder">
+                    🎓
+                </div>
+                <div class="polaroid-caption">ITM Gwalior CS (2021-2025)</div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- JavaScript Script -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
